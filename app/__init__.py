@@ -1,0 +1,1 @@
+"""ComicDetective uygulama paketi."""

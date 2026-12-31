@@ -1,0 +1,4 @@
+customtkinter>=5.2.2   # Modern görünümlü arayüz
+Pillow>=10.1.0         # Görsel yükleme, yer tutucu kapaklar, ikonlar
+PyMuPDF>=1.24.0        # PDF okuyucu (Aşama 2: Comic Library)
+ffpyplayer>=4.5.0      # Doom easter egg intro videosu (görüntü + ses). Yoksa intro atlanır.

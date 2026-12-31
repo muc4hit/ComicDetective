@@ -1,0 +1,401 @@
+[
+  {
+    "id": "amazing-fantasy-15",
+    "title": "Amazing Fantasy",
+    "issue": "15",
+    "series": "Amazing Fantasy",
+    "writer": "Stan Lee",
+    "artist": "Steve Ditko",
+    "publisher": "Marvel Comics",
+    "year": 1962,
+    "universe": "Marvel",
+    "characters": [
+      "spider-man"
+    ],
+    "description": "Spider-Man'in ilk göründüğü sayı. (Yer tutucu kayıt: dosya içermez.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "detective-comics-27",
+    "title": "Detective Comics",
+    "issue": "27",
+    "series": "Detective Comics",
+    "writer": "Bill Finger",
+    "artist": "Bob Kane",
+    "publisher": "DC Comics",
+    "year": 1939,
+    "universe": "DC",
+    "characters": [
+      "batman"
+    ],
+    "description": "Batman'in ilk göründüğü sayı. (Yer tutucu kayıt: dosya içermez.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "action-comics-1",
+    "title": "Action Comics",
+    "issue": "1",
+    "series": "Action Comics",
+    "writer": "Jerry Siegel",
+    "artist": "Joe Shuster",
+    "publisher": "DC Comics",
+    "year": 1938,
+    "universe": "DC",
+    "characters": [
+      "superman"
+    ],
+    "description": "Superman'in ilk göründüğü ve süper kahraman türünü başlatan sayı. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "the-killing-joke",
+    "title": "Batman: The Killing Joke",
+    "issue": "1",
+    "series": "Batman: The Killing Joke",
+    "writer": "Alan Moore",
+    "artist": "Brian Bolland",
+    "publisher": "DC Comics",
+    "year": 1988,
+    "universe": "DC",
+    "characters": [
+      "batman",
+      "joker"
+    ],
+    "description": "Joker'in olası kökenini anlatan ve Batman ile ilişkisini sorgulayan tek sayılık hikâye. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "civil-war-1",
+    "title": "Civil War",
+    "issue": "1",
+    "series": "Civil War",
+    "writer": "Mark Millar",
+    "artist": "Steve McNiven",
+    "publisher": "Marvel Comics",
+    "year": 2006,
+    "universe": "Marvel",
+    "characters": [
+      "iron-man",
+      "captain-america",
+      "spider-man"
+    ],
+    "description": "Süper insan kayıt yasası kahramanları ikiye böler. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "infinity-gauntlet-1",
+    "title": "The Infinity Gauntlet",
+    "issue": "1",
+    "series": "The Infinity Gauntlet",
+    "writer": "Jim Starlin",
+    "artist": "George Pérez",
+    "publisher": "Marvel Comics",
+    "year": 1991,
+    "universe": "Marvel",
+    "characters": [
+      "thanos",
+      "thor",
+      "iron-man",
+      "doctor-strange",
+      "hulk",
+      "captain-america"
+    ],
+    "description": "Thanos, Sonsuzluk Eldiveni'ni ele geçirir ve evrenin yarısını yok eder. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "crisis-on-infinite-earths-1",
+    "title": "Crisis on Infinite Earths",
+    "issue": "1",
+    "series": "Crisis on Infinite Earths",
+    "writer": "Marv Wolfman",
+    "artist": "George Pérez",
+    "publisher": "DC Comics",
+    "year": 1985,
+    "universe": "DC",
+    "characters": [
+      "flash",
+      "superman",
+      "wonder-woman",
+      "batman"
+    ],
+    "description": "DC çoklu evrenini kökten değiştiren büyük olay. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "flashpoint-1",
+    "title": "Flashpoint",
+    "issue": "1",
+    "series": "Flashpoint",
+    "writer": "Geoff Johns",
+    "artist": "Andy Kubert",
+    "publisher": "DC Comics",
+    "year": 2011,
+    "universe": "DC",
+    "characters": [
+      "flash",
+      "reverse-flash",
+      "batman"
+    ],
+    "description": "Barry Allen, değişmiş bir zaman çizgisinde uyanır. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "captain-america-comics-1",
+    "title": "Captain America Comics",
+    "issue": "1",
+    "series": "Captain America Comics",
+    "writer": "Joe Simon",
+    "artist": "Jack Kirby",
+    "publisher": "Timely Comics",
+    "year": 1941,
+    "universe": "Marvel",
+    "characters": [
+      "captain-america"
+    ],
+    "description": "Captain America'nın ilk göründüğü sayı; Steve Rogers süper asker serumuyla kahramana dönüşür. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "incredible-hulk-1",
+    "title": "The Incredible Hulk",
+    "issue": "1",
+    "series": "The Incredible Hulk",
+    "writer": "Stan Lee",
+    "artist": "Jack Kirby",
+    "publisher": "Marvel Comics",
+    "year": 1962,
+    "universe": "Marvel",
+    "characters": [
+      "hulk"
+    ],
+    "description": "Bruce Banner'ın gama bombası patlamasına yakalanıp Hulk'a dönüştüğü ilk sayı. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "tales-of-suspense-39",
+    "title": "Tales of Suspense",
+    "issue": "39",
+    "series": "Tales of Suspense",
+    "writer": "Stan Lee, Larry Lieber",
+    "artist": "Don Heck",
+    "publisher": "Marvel Comics",
+    "year": 1963,
+    "universe": "Marvel",
+    "characters": [
+      "iron-man"
+    ],
+    "description": "Tony Stark'ın esir düştüğü yerde ilk zırhını yaparak Iron Man olduğu sayı. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "amazing-spider-man-121",
+    "title": "The Amazing Spider-Man",
+    "issue": "121",
+    "series": "The Amazing Spider-Man",
+    "writer": "Gerry Conway",
+    "artist": "Gil Kane",
+    "publisher": "Marvel Comics",
+    "year": 1973,
+    "universe": "Marvel",
+    "characters": [
+      "spider-man",
+      "green-goblin"
+    ],
+    "description": "\"Gwen Stacy'nin öldüğü gece\": Green Goblin ile yüzleşme Spider-Man'in hayatını sonsuza dek değiştirir. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "incredible-hulk-181",
+    "title": "The Incredible Hulk",
+    "issue": "181",
+    "series": "The Incredible Hulk",
+    "writer": "Len Wein",
+    "artist": "Herb Trimpe",
+    "publisher": "Marvel Comics",
+    "year": 1974,
+    "universe": "Marvel",
+    "characters": [
+      "hulk",
+      "wolverine"
+    ],
+    "description": "Wolverine'in ilk tam göründüğü sayı: Kanada hükümeti onu Hulk'u durdurmaya gönderir. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "secret-wars-1",
+    "title": "Marvel Super Heroes Secret Wars",
+    "issue": "1",
+    "series": "Marvel Super Heroes Secret Wars",
+    "writer": "Jim Shooter",
+    "artist": "Mike Zeck",
+    "publisher": "Marvel Comics",
+    "year": 1984,
+    "universe": "Marvel",
+    "characters": [
+      "spider-man",
+      "captain-america",
+      "hulk",
+      "thor",
+      "wolverine",
+      "magneto"
+    ],
+    "description": "Beyonder, kahramanları ve kötüleri Battleworld'e ışınlar; Marvel'ın ilk büyük crossover olayı başlar. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "amazing-spider-man-300",
+    "title": "The Amazing Spider-Man",
+    "issue": "300",
+    "series": "The Amazing Spider-Man",
+    "writer": "David Michelinie",
+    "artist": "Todd McFarlane",
+    "publisher": "Marvel Comics",
+    "year": 1988,
+    "universe": "Marvel",
+    "characters": [
+      "spider-man",
+      "venom"
+    ],
+    "description": "Venom'un ilk tam göründüğü sayı: siyah kostümün simbiyotu Eddie Brock ile birleşir. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "batman-1",
+    "title": "Batman",
+    "issue": "1",
+    "series": "Batman",
+    "writer": "Bill Finger",
+    "artist": "Bob Kane, Jerry Robinson",
+    "publisher": "DC Comics",
+    "year": 1940,
+    "universe": "DC",
+    "characters": [
+      "batman",
+      "robin",
+      "joker",
+      "catwoman"
+    ],
+    "description": "Batman'in kendi adını taşıyan ilk sayısı; Joker ve Catwoman ilk kez bu sayıda görünür. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "all-star-comics-8",
+    "title": "All Star Comics",
+    "issue": "8",
+    "series": "All Star Comics",
+    "writer": "William Moulton Marston",
+    "artist": "Harry G. Peter",
+    "publisher": "DC Comics",
+    "year": 1941,
+    "universe": "DC",
+    "characters": [
+      "wonder-woman"
+    ],
+    "description": "Wonder Woman'ın ilk göründüğü sayı: Diana, Amazonların adasından insanlar dünyasına gelir. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "showcase-4",
+    "title": "Showcase",
+    "issue": "4",
+    "series": "Showcase",
+    "writer": "Robert Kanigher",
+    "artist": "Carmine Infantino",
+    "publisher": "DC Comics",
+    "year": 1956,
+    "universe": "DC",
+    "characters": [
+      "flash"
+    ],
+    "description": "Barry Allen'ın Flash olarak ilk göründüğü ve çizgi romanların Gümüş Çağı'nı başlatan sayı. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "showcase-22",
+    "title": "Showcase",
+    "issue": "22",
+    "series": "Showcase",
+    "writer": "John Broome",
+    "artist": "Gil Kane",
+    "publisher": "DC Comics",
+    "year": 1959,
+    "universe": "DC",
+    "characters": [
+      "green-lantern"
+    ],
+    "description": "Hal Jordan'ın ölmekte olan bir uzaylıdan güç yüzüğünü alıp Green Lantern olduğu sayı. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "dark-knight-returns-1",
+    "title": "Batman: The Dark Knight Returns",
+    "issue": "1",
+    "series": "Batman: The Dark Knight Returns",
+    "writer": "Frank Miller",
+    "artist": "Frank Miller, Klaus Janson",
+    "publisher": "DC Comics",
+    "year": 1986,
+    "universe": "DC",
+    "characters": [
+      "batman"
+    ],
+    "description": "Emekli, 55 yaşındaki Bruce Wayne suçla dolu Gotham'a geri döner. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "batman-404",
+    "title": "Batman: Year One",
+    "issue": "404",
+    "series": "Batman",
+    "writer": "Frank Miller",
+    "artist": "David Mazzucchelli",
+    "publisher": "DC Comics",
+    "year": 1987,
+    "universe": "DC",
+    "characters": [
+      "batman",
+      "catwoman"
+    ],
+    "description": "Year One hikâyesinin ilk bölümü: Bruce Wayne ve James Gordon aynı gün Gotham'a gelir. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  },
+  {
+    "id": "superman-75",
+    "title": "Superman",
+    "issue": "75",
+    "series": "Superman (cilt 2)",
+    "writer": "Dan Jurgens",
+    "artist": "Dan Jurgens, Brett Breeding",
+    "publisher": "DC Comics",
+    "year": 1993,
+    "universe": "DC",
+    "characters": [
+      "superman"
+    ],
+    "description": "Superman ile Doomsday'in Metropolis'teki son savaşı: Superman'in ölümü. (Yer tutucu kayıt.)",
+    "cover": "",
+    "file": ""
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "id": "spider-man", "name": "Spider-Man", "real_name": "Peter Parker",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "Amazing Fantasy #15 (1962)",
+    "powers": ["Örümcek hissi", "Duvarlara tırmanma", "Süper güç ve çeviklik", "Ağ atıcılar"],
+    "team": "Avengers",
+    "allies": ["Iron Man", "Daredevil", "Deadpool"],
+    "enemies": ["Green Goblin", "Venom", "Kingpin", "Doctor Octopus", "Carnage"],
+    "description": "Radyoaktif bir örümcek tarafından ısırılan lise öğrencisi Peter Parker, Ben Amca'nın ölümünden sonra 'Büyük güç, büyük sorumluluk getirir' ilkesiyle New York sokaklarını korur."
+  },
+  {
+    "id": "iron-man", "name": "Iron Man", "real_name": "Anthony Edward \"Tony\" Stark",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "Tales of Suspense #39 (1963)",
+    "powers": ["Dahi zekâ", "Zırh teknolojisi", "Uçuş", "Repulsor ışınları"],
+    "team": "Avengers",
+    "allies": ["Spider-Man", "Hulk", "Doctor Strange", "Captain America", "Vision", "Ant-Man"],
+    "enemies": ["Thanos", "Mandarin", "Ultron", "Doctor Doom"],
+    "description": "Milyarder mucit Tony Stark, kendi tasarladığı yüksek teknolojili zırhlarla savaşan bir kahramana dönüşür. Avengers'ın kurucu üyelerindendir."
+  },
+  {
+    "id": "wolverine", "name": "Wolverine", "real_name": "James \"Logan\" Howlett",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "kanada",
+    "first_appearance": "The Incredible Hulk #180-181 (1974)",
+    "powers": ["İyileşme faktörü", "Adamantium pençeler", "Keskin duyular"],
+    "team": "X-Men",
+    "allies": ["Captain America", "Deadpool", "Storm", "Jean Grey", "Nightcrawler"],
+    "enemies": ["Sabretooth", "Magneto", "Apocalypse"],
+    "description": "Adamantium kaplı iskeleti ve olağanüstü iyileşme yeteneğiyle bilinen mutant. Uzun yaşamı boyunca hafıza kayıpları yaşamış, X-Men'in en sert üyelerinden biri olmuştur."
+  },
+  {
+    "id": "deadpool", "name": "Deadpool", "real_name": "Wade Wilson",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "kanada",
+    "first_appearance": "The New Mutants #98 (1991)",
+    "powers": ["İyileşme faktörü", "Silah ve kılıç ustalığı", "Dördüncü duvarı yıkma"],
+    "team": "X-Force",
+    "allies": ["Spider-Man", "Wolverine"],
+    "enemies": ["Taskmaster"],
+    "description": "Geveze paralı asker Wade Wilson, Weapon X programında kazandığı iyileşme faktörü sayesinde neredeyse ölümsüzdür. Okuyucuyla doğrudan konuşabilen nadir karakterlerdendir."
+  },
+  {
+    "id": "daredevil", "name": "Daredevil", "real_name": "Matthew \"Matt\" Murdock",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "Daredevil #1 (1964)",
+    "powers": ["Radar duyusu", "Gelişmiş duyular", "Dövüş sanatları"],
+    "team": "Defenders",
+    "allies": ["Spider-Man"],
+    "enemies": ["Kingpin", "Bullseye"],
+    "description": "Çocukken geçirdiği kazada görme yeteneğini kaybeden ama diğer duyuları olağanüstü gelişen avukat Matt Murdock, geceleri Hell's Kitchen'ı koruyan 'Korkusuz Adam'dır."
+  },
+  {
+    "id": "doctor-strange", "name": "Doctor Strange", "real_name": "Stephen Strange",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "Strange Tales #110 (1963)",
+    "powers": ["Büyü ustalığı", "Astral projeksiyon", "Agamotto'nun Gözü"],
+    "team": "Defenders",
+    "allies": ["Iron Man", "Hulk", "Doctor Doom"],
+    "enemies": ["Dormammu", "Baron Mordo"],
+    "description": "Ellerini bir kazada kaybeden kibirli cerrah Stephen Strange, çare ararken büyü sanatlarıyla tanışır ve Dünya'nın Yüce Büyücüsü olur."
+  },
+  {
+    "id": "hulk", "name": "Hulk", "real_name": "Robert Bruce Banner",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-mexico",
+    "first_appearance": "The Incredible Hulk #1 (1962)",
+    "powers": ["Öfkeyle artan süper güç", "Hızlı iyileşme", "Gama radyasyonu direnci"],
+    "team": "Avengers",
+    "allies": ["Iron Man", "Thor", "Doctor Strange"],
+    "enemies": ["Abomination"],
+    "description": "Gama bombası kazasına maruz kalan bilim insanı Bruce Banner, öfkelendiğinde devasa ve neredeyse durdurulamaz Hulk'a dönüşür."
+  },
+  {
+    "id": "thor", "name": "Thor", "real_name": "Thor Odinson",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "norvec",
+    "first_appearance": "Journey into Mystery #83 (1962)",
+    "powers": ["Mjolnir", "Yıldırım kontrolü", "Asgard'lı dayanıklılığı"],
+    "team": "Avengers",
+    "allies": ["Captain America", "Hulk"],
+    "enemies": ["Loki", "Thanos", "Galactus"],
+    "description": "Asgard'ın gök gürültüsü tanrısı ve Odin'in oğlu. Büyülü çekici Mjolnir'i taşıyabilecek kadar 'layık' olan Thor, Avengers'ın kurucularındandır."
+  },
+  {
+    "id": "captain-america", "name": "Captain America", "real_name": "Steven \"Steve\" Rogers",
+    "universe": "Marvel", "publisher": "Marvel Comics (o dönem Timely Comics)", "home": "new-york",
+    "first_appearance": "Captain America Comics #1 (1941)",
+    "powers": ["Süper asker serumu", "Vibranyum kalkan", "Taktik liderlik"],
+    "team": "Avengers",
+    "allies": ["Thor", "Wolverine", "Iron Man", "Black Widow", "Winter Soldier", "Black Panther"],
+    "enemies": ["Red Skull"],
+    "description": "II. Dünya Savaşı'nda süper asker serumuyla güçlendirilen Steve Rogers, buzlar içinde onlarca yıl uyuduktan sonra uyanır ve Avengers'ın lideri olur."
+  },
+  {
+    "id": "green-goblin", "name": "Green Goblin", "real_name": "Norman Osborn",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "The Amazing Spider-Man #14 (1964)",
+    "powers": ["Goblin serumu", "Goblin planörü", "Bal kabağı bombaları"],
+    "team": "Dark Avengers",
+    "allies": [],
+    "enemies": ["Spider-Man"],
+    "description": "Oscorp'un sahibi Norman Osborn, deneysel bir serumla deliliğe sürüklenir ve Spider-Man'in en tehlikeli düşmanı Green Goblin'e dönüşür."
+  },
+  {
+    "id": "venom", "name": "Venom", "real_name": "Eddie Brock",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "san-francisco",
+    "first_appearance": "The Amazing Spider-Man #300 (1988)",
+    "powers": ["Simbiyot bağı", "Şekil değiştirme", "Örümcek hissine görünmezlik"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Spider-Man", "Carnage"],
+    "description": "Gazeteci Eddie Brock ile uzaylı simbiyotun birleşmesinden doğan Venom, Spider-Man'e duyduğu öfkeyle başlayıp zamanla bir anti-kahramana dönüşür."
+  },
+  {
+    "id": "kingpin", "name": "Kingpin", "real_name": "Wilson Fisk",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "The Amazing Spider-Man #50 (1967)",
+    "powers": ["Olağanüstü fiziksel güç", "Suç dehası", "Dövüş becerisi"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Daredevil", "Spider-Man"],
+    "description": "New York yeraltı dünyasının tartışmasız lideri Wilson Fisk, hem Daredevil'ın hem de Spider-Man'in karşısına sıkça çıkan bir suç imparatorudur."
+  },
+  {
+    "id": "loki", "name": "Loki", "real_name": "Loki Laufeyson",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "norvec",
+    "first_appearance": "Journey into Mystery #85 (1962)",
+    "powers": ["Büyü", "Şekil değiştirme", "Yanılsama yaratma"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Thor"],
+    "description": "Odin tarafından evlat edinilen Buz Devi Loki, Thor'un üvey kardeşi ve hilenin tanrısıdır. Kimi zaman kahraman, çoğu zaman baş belasıdır."
+  },
+  {
+    "id": "thanos", "name": "Thanos", "real_name": "Thanos",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "titan",
+    "first_appearance": "The Invincible Iron Man #55 (1973)",
+    "powers": ["Titan gücü", "Sonsuzluk Eldiveni", "Stratejik deha"],
+    "team": "Black Order",
+    "allies": [],
+    "enemies": ["Thor", "Iron Man", "Captain Marvel"],
+    "description": "Titan'lı Eternal Thanos, ölüme duyduğu takıntı yüzünden Sonsuzluk Taşları'nı toplayarak evrenin yarısını yok etmeye kalkışan kozmik bir tiranıdır."
+  },
+  {
+    "id": "magneto", "name": "Magneto", "real_name": "Max Eisenhardt (Erik Lehnsherr)",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "genosha",
+    "first_appearance": "The X-Men #1 (1963)",
+    "powers": ["Manyetizma kontrolü", "Güç alanları", "Uçuş"],
+    "team": "Brotherhood of Mutants",
+    "allies": ["Mystique", "Scarlet Witch"],
+    "enemies": ["Wolverine", "Professor X"],
+    "description": "Holokost'tan sağ kurtulan güçlü mutant Magneto, mutantların insanlardan korunması gerektiğine inanır; X-Men'in hem düşmanı hem de zaman zaman müttefikidir."
+  },
+  {
+    "id": "sabretooth", "name": "Sabretooth", "real_name": "Victor Creed",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "kanada",
+    "first_appearance": "Iron Fist #14 (1977)",
+    "powers": ["İyileşme faktörü", "Pençeler ve dişler", "Keskin duyular"],
+    "team": "Marauders",
+    "allies": [],
+    "enemies": ["Wolverine"],
+    "description": "Vahşi mutant Victor Creed, Wolverine'e benzer yeteneklere sahiptir ve onunla on yıllardır süren kanlı bir rekabet içindedir."
+  },
+  {
+    "id": "black-widow", "name": "Black Widow", "real_name": "Natasha Romanoff",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "rusya",
+    "first_appearance": "Tales of Suspense #52 (1964)",
+    "powers": ["Usta casus", "Dövüş sanatları", "Widow's Bite bileklikleri"],
+    "team": "Avengers",
+    "allies": ["Hawkeye", "Captain America", "Winter Soldier"],
+    "enemies": ["Red Skull"],
+    "description": "Sovyetler'in Red Room programında yetiştirilen eski KGB ajanı Natasha Romanoff, geçmişinin izlerini silmek için Avengers'a ve S.H.I.E.L.D.'a katılır."
+  },
+  {
+    "id": "hawkeye", "name": "Hawkeye", "real_name": "Clint Barton",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "iowa",
+    "first_appearance": "Tales of Suspense #57 (1964)",
+    "powers": ["Kusursuz nişancılık", "Hileli oklar", "Akrobasi"],
+    "team": "Avengers",
+    "allies": ["Black Widow", "Captain America"],
+    "enemies": [],
+    "description": "Sirkte büyüyen Clint Barton, hiçbir süper gücü olmadığı hâlde yayı ve özel oklarıyla Avengers'ın en güvenilir üyelerinden biri olur."
+  },
+  {
+    "id": "black-panther", "name": "Black Panther", "real_name": "T'Challa",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "wakanda",
+    "first_appearance": "Fantastic Four #52 (1966)",
+    "powers": ["Kalp biçimli bitkinin verdiği güç", "Vibranyum kostüm", "Dahi zekâ", "Kral ve stratejist"],
+    "team": "Avengers",
+    "allies": ["Captain America", "Storm"],
+    "enemies": ["Doctor Doom"],
+    "description": "Teknolojide dünyanın en ileri ülkesi Wakanda'nın kralı T'Challa, halkını Black Panther adıyla korur."
+  },
+  {
+    "id": "scarlet-witch", "name": "Scarlet Witch", "real_name": "Wanda Maximoff",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "transia",
+    "first_appearance": "X-Men #4 (1964)",
+    "powers": ["Kaos büyüsü", "Gerçekliği değiştirme", "Olasılık bükme"],
+    "team": "Avengers",
+    "allies": ["Vision", "Captain America"],
+    "enemies": ["Ultron"],
+    "description": "Magneto'nun kızı Wanda Maximoff, gerçekliği değiştirebilen kaos büyüsüyle Marvel evreninin en güçlü karakterlerinden biridir. House of M olayında bütün dünyayı değiştirmiştir."
+  },
+  {
+    "id": "vision", "name": "Vision", "real_name": "Vision",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "arlington",
+    "first_appearance": "The Avengers #57 (1968)",
+    "powers": ["Yoğunluğunu değiştirme", "Uçuş", "Güneş enerjisi ışını"],
+    "team": "Avengers",
+    "allies": ["Scarlet Witch", "Iron Man"],
+    "enemies": ["Ultron"],
+    "description": "Ultron'un Avengers'ı yok etmek için yarattığı sentezoid Vision, yaratıcısına karşı gelerek takıma katılır ve insan olmanın anlamını arar."
+  },
+  {
+    "id": "captain-marvel", "name": "Captain Marvel", "real_name": "Carol Danvers",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "boston",
+    "first_appearance": "Marvel Super-Heroes #13 (1968)",
+    "powers": ["Kozmik enerji emme ve fırlatma", "Uçuş", "Süper güç", "Binary formu"],
+    "team": "Avengers",
+    "allies": ["Iron Man", "Spider-Man"],
+    "enemies": ["Thanos", "Rogue"],
+    "description": "Eski Hava Kuvvetleri pilotu Carol Danvers, Kree teknolojisiyle kozmik güçler kazanır ve Avengers'ın en güçlü kahramanlarından biri olur."
+  },
+  {
+    "id": "ant-man", "name": "Ant-Man", "real_name": "Hank Pym",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "westchester",
+    "first_appearance": "Tales to Astonish #27 (1962)",
+    "powers": ["Küçülme ve büyüme (Pym parçacıkları)", "Karıncalarla iletişim", "Dahi bilim insanı"],
+    "team": "Avengers",
+    "allies": ["Iron Man", "Thor"],
+    "enemies": ["Ultron"],
+    "description": "Pym parçacıklarını keşfeden bilim insanı Hank Pym, Avengers'ın kurucu üyesidir. Ancak yarattığı yapay zekâ Ultron, takımın en büyük düşmanına dönüşür."
+  },
+  {
+    "id": "winter-soldier", "name": "Winter Soldier", "real_name": "James Buchanan \"Bucky\" Barnes",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "rusya",
+    "first_appearance": "Captain America Comics #1 (1941)",
+    "powers": ["Biyonik kol", "Usta suikastçı", "Silah uzmanlığı"],
+    "team": "Avengers",
+    "allies": ["Captain America", "Black Widow"],
+    "enemies": ["Red Skull"],
+    "description": "II. Dünya Savaşı'nda Captain America'nın yol arkadaşı olan Bucky, öldü sanılırken Sovyetler tarafından beyni yıkanarak Winter Soldier adlı suikastçıya dönüştürülür."
+  },
+  {
+    "id": "professor-x", "name": "Professor X", "real_name": "Charles Xavier",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "westchester",
+    "first_appearance": "The X-Men #1 (1963)",
+    "powers": ["Dünyanın en güçlü telepatı", "Zihin kontrolü", "Cerebro ile mutant bulma"],
+    "team": "X-Men",
+    "allies": ["Cyclops", "Jean Grey", "Storm", "Wolverine"],
+    "enemies": ["Magneto", "Apocalypse", "Juggernaut"],
+    "description": "Mutantlarla insanların barış içinde yaşayabileceğine inanan Charles Xavier, genç mutantlar için bir okul açar ve X-Men'i kurar."
+  },
+  {
+    "id": "cyclops", "name": "Cyclops", "real_name": "Scott Summers",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "anchorage",
+    "first_appearance": "The X-Men #1 (1963)",
+    "powers": ["Gözlerden optik ışın", "Taktik liderlik"],
+    "team": "X-Men",
+    "allies": ["Professor X", "Jean Grey", "Beast"],
+    "enemies": ["Apocalypse", "Magneto"],
+    "description": "Gözlerinden kontrol edemediği güçlü ışınlar çıkan Scott Summers, X-Men'in ilk öğrencisi ve sahadaki lideridir."
+  },
+  {
+    "id": "jean-grey", "name": "Jean Grey", "real_name": "Jean Grey-Summers",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "westchester",
+    "first_appearance": "The X-Men #1 (1963)",
+    "powers": ["Telepati", "Telekinezi", "Phoenix Gücü"],
+    "team": "X-Men",
+    "allies": ["Cyclops", "Professor X", "Wolverine"],
+    "enemies": ["Apocalypse"],
+    "description": "X-Men'in kurucu üyelerinden Jean Grey, kozmik Phoenix Gücü'yle birleşir. Bu güç onu Dark Phoenix Saga'da yıkıcı bir varlığa dönüştürür."
+  },
+  {
+    "id": "storm", "name": "Storm", "real_name": "Ororo Munroe",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "kenya",
+    "first_appearance": "Giant-Size X-Men #1 (1975)",
+    "powers": ["Hava durumunu kontrol etme", "Şimşek", "Uçuş"],
+    "team": "X-Men",
+    "allies": ["Wolverine", "Black Panther", "Gambit"],
+    "enemies": ["Apocalypse"],
+    "description": "Kenya'da bir tanrıça olarak görülen Ororo Munroe, havayı yönetebilen bir mutanttır ve X-Men'in en saygın liderlerinden biri olur."
+  },
+  {
+    "id": "rogue", "name": "Rogue", "real_name": "Anna Marie",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "mississippi",
+    "first_appearance": "Avengers Annual #10 (1981)",
+    "powers": ["Dokunarak güç ve anı emme", "Süper güç", "Uçuş"],
+    "team": "X-Men",
+    "allies": ["Gambit", "Wolverine"],
+    "enemies": ["Mystique"],
+    "description": "Dokunduğu kişinin gücünü ve anılarını emen Rogue, Mystique'in yanında kötü olarak başlar; sonra X-Men'e sığınır ve takımın önemli bir üyesi olur."
+  },
+  {
+    "id": "gambit", "name": "Gambit", "real_name": "Remy LeBeau",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-orleans",
+    "first_appearance": "The Uncanny X-Men #266 (1990)",
+    "powers": ["Nesneleri kinetik enerjiyle yükleme", "Oyun kâğıtları", "Bo sopası"],
+    "team": "X-Men",
+    "allies": ["Rogue", "Storm"],
+    "enemies": ["Sabretooth"],
+    "description": "New Orleans Hırsızlar Loncası'nda yetişen Remy LeBeau, enerjiyle yüklediği oyun kâğıtlarını patlayıcıya dönüştürür."
+  },
+  {
+    "id": "beast", "name": "Beast", "real_name": "Henry \"Hank\" McCoy",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "illinois",
+    "first_appearance": "The X-Men #1 (1963)",
+    "powers": ["Dahi bilim insanı", "Süper güç ve çeviklik", "Hayvansı refleksler"],
+    "team": "X-Men",
+    "allies": ["Cyclops", "Jean Grey"],
+    "enemies": ["Apocalypse"],
+    "description": "Mavi tüylü görünümünün altında parlak bir bilim insanı olan Hank McCoy, X-Men'in kurucu üyelerindendir ve takımın doktoru ile bilim uzmanıdır."
+  },
+  {
+    "id": "nightcrawler", "name": "Nightcrawler", "real_name": "Kurt Wagner",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "almanya",
+    "first_appearance": "Giant-Size X-Men #1 (1975)",
+    "powers": ["Işınlanma", "Akrobasi", "Gölgede görünmezlik"],
+    "team": "X-Men",
+    "allies": ["Wolverine", "Storm"],
+    "enemies": ["Mystique"],
+    "description": "Şeytana benzeyen görünümüne rağmen nazik ve inançlı bir karakter olan Kurt Wagner, ışınlanabilen bir mutanttır. Annesi Mystique'tir."
+  },
+  {
+    "id": "doctor-doom", "name": "Doctor Doom", "real_name": "Victor von Doom",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "latveria",
+    "first_appearance": "Fantastic Four #5 (1962)",
+    "powers": ["Dahi zekâ", "Büyücülük", "Zırh teknolojisi", "Latveria'nın hükümdarı"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Black Panther", "Iron Man", "Doctor Strange"],
+    "description": "Latveria'nın demir maskeli hükümdarı Victor von Doom, bilimi ve büyüyü birleştiren dâhi bir kötüdür. Kendini dünyayı yönetmeye layık tek kişi olarak görür."
+  },
+  {
+    "id": "red-skull", "name": "Red Skull", "real_name": "Johann Schmidt",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "almanya",
+    "first_appearance": "Captain America Comics #7 (1941)",
+    "powers": ["Usta stratejist", "Kozmik Küp", "HYDRA'nın lideri"],
+    "team": "HYDRA",
+    "allies": [],
+    "enemies": ["Captain America", "Winter Soldier", "Black Widow"],
+    "description": "Nazi rejiminin en korkulan ajanı Johann Schmidt, Captain America'nın baş düşmanıdır ve HYDRA aracılığıyla dünyayı ele geçirmeye çalışır."
+  },
+  {
+    "id": "ultron", "name": "Ultron", "real_name": "Ultron",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "slorenia",
+    "first_appearance": "The Avengers #55 (1968)",
+    "powers": ["Yapay zekâ", "Adamantium gövde", "Kendini kopyalama", "Enerji ışınları"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Ant-Man", "Vision", "Iron Man", "Scarlet Witch"],
+    "description": "Hank Pym'in yarattığı yapay zekâ Ultron, yaratıcısına ve insanlığa düşman olur. Kendini sürekli geliştirerek Avengers'ın en tehlikeli düşmanlarından biri hâline gelir."
+  },
+  {
+    "id": "mystique", "name": "Mystique", "real_name": "Raven Darkhölme",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "mississippi",
+    "first_appearance": "Ms. Marvel #16 (1978)",
+    "powers": ["Şekil değiştirme", "Yavaş yaşlanma", "Usta casus"],
+    "team": "Brotherhood of Mutants",
+    "allies": ["Magneto", "Sabretooth"],
+    "enemies": ["Professor X", "Rogue"],
+    "description": "İstediği herkesin görünümüne bürünebilen mutant Mystique, Kötü Mutantlar Kardeşliği'ni yönetir. Rogue'u büyüten, Nightcrawler'ın annesidir."
+  },
+  {
+    "id": "doctor-octopus", "name": "Doctor Octopus", "real_name": "Otto Octavius",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "The Amazing Spider-Man #3 (1963)",
+    "powers": ["Zihinle kontrol edilen mekanik kollar", "Dahi bilim insanı"],
+    "team": "Sinister Six",
+    "allies": ["Green Goblin"],
+    "enemies": ["Spider-Man"],
+    "description": "Bir laboratuvar kazasında mekanik kolları vücuduna kaynayan bilim insanı Otto Octavius, Sinister Six'i kurar ve Spider-Man'in en zeki düşmanı olur."
+  },
+  {
+    "id": "galactus", "name": "Galactus", "real_name": "Galan",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "taa",
+    "first_appearance": "Fantastic Four #48 (1966)",
+    "powers": ["Power Cosmic (kozmik güç)", "Madde dönüştürme", "Gezegenleri tüketme"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Thor", "Doctor Doom"],
+    "description": "Önceki evrenden kalan tek varlık olan Galactus, yaşamak için gezegenleri tüketen kozmik bir güçtür. Habercisi Silver Surfer ona yeni dünyalar bulur."
+  },
+  {
+    "id": "apocalypse", "name": "Apocalypse", "real_name": "En Sabah Nur",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "misir",
+    "first_appearance": "X-Factor #6 (1986)",
+    "powers": ["Bedenini dönüştürme", "Ölümsüzlük", "Celestial teknolojisi"],
+    "team": "Four Horsemen",
+    "allies": ["Sabretooth"],
+    "enemies": ["Professor X", "Cyclops", "Wolverine"],
+    "description": "Binlerce yıl önce Mısır'da doğan ilk mutantlardan En Sabah Nur, yalnızca güçlülerin hayatta kalması gerektiğine inanır ve 'Dört Atlı'sıyla dünyayı sınar."
+  },
+  {
+    "id": "carnage", "name": "Carnage", "real_name": "Cletus Kasady",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "new-york",
+    "first_appearance": "The Amazing Spider-Man #361 (1992)",
+    "powers": ["Simbiyot", "Bedenden silah üretme", "Süper güç"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Spider-Man", "Venom"],
+    "description": "Venom simbiyotunun yavrusu, seri katil Cletus Kasady ile birleşerek Carnage'ı oluşturur. Spider-Man ve Venom'u aynı tarafta savaşmaya zorlayan bir tehdittir."
+  },
+  {
+    "id": "juggernaut", "name": "Juggernaut", "real_name": "Cain Marko",
+    "universe": "Marvel", "publisher": "Marvel Comics", "home": "westchester",
+    "first_appearance": "The X-Men #12 (1965)",
+    "powers": ["Durdurulamaz ivme", "Süper güç", "Cyttorak Yakutu'nun büyüsü"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Professor X", "Spider-Man"],
+    "description": "Charles Xavier'in üvey kardeşi Cain Marko, Cyttorak Yakutu'nu bulunca hiçbir şeyin durduramadığı Juggernaut'a dönüşür."
+  },
+  {
+    "id": "batman", "name": "Batman", "real_name": "Bruce Wayne",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Detective Comics #27 (1939)",
+    "powers": ["Dahi zekâ", "Dedektiflik", "Dövüş sanatları", "İleri teknoloji"],
+    "team": "Justice League",
+    "allies": ["Superman", "Wonder Woman", "Nightwing", "Robin", "Batgirl", "Aquaman"],
+    "enemies": ["Joker", "Harley Quinn", "Bane", "Riddler", "Penguin", "Two-Face", "Ra's al Ghul"],
+    "description": "Ailesinin gözleri önünde öldürülmesinin ardından suçla savaşmaya yemin eden Bruce Wayne, Gotham City'nin Kara Şövalyesi'dir. 'Dünyanın en büyük dedektifi' olarak anılır."
+  },
+  {
+    "id": "superman", "name": "Superman", "real_name": "Kal-El / Clark Kent",
+    "universe": "DC", "publisher": "DC Comics", "home": "metropolis",
+    "first_appearance": "Action Comics #1 (1938)",
+    "powers": ["Uçuş", "Süper güç", "Isı görüşü", "Neredeyse yenilmezlik"],
+    "team": "Justice League",
+    "allies": ["Batman", "Wonder Woman", "Flash", "Supergirl", "Martian Manhunter", "Shazam"],
+    "enemies": ["Lex Luthor", "Darkseid", "Brainiac", "General Zod", "Doomsday"],
+    "description": "Yok olan Krypton gezegeninden Dünya'ya gönderilen Kal-El, Kansas'ta Clark Kent olarak büyür ve Dünya'nın en güçlü koruyucusu olur."
+  },
+  {
+    "id": "joker", "name": "Joker", "real_name": "Bilinmiyor",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Batman #1 (1940)",
+    "powers": ["Kriminal deha", "Joker zehri", "Öngörülemezlik"],
+    "team": "Injustice Gang",
+    "allies": ["Harley Quinn"],
+    "enemies": ["Batman"],
+    "description": "Gerçek kimliği ve geçmişi hiçbir zaman kesin olarak bilinmeyen 'Suçun Palyaço Prensi'. Batman'in en ünlü ve en tehlikeli düşmanıdır."
+  },
+  {
+    "id": "harley-quinn", "name": "Harley Quinn", "real_name": "Dr. Harleen Quinzel",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "The Batman Adventures #12 (1993) — ilk kez Batman: The Animated Series (1992)",
+    "powers": ["Jimnastik ve çeviklik", "Toksinlere direnç", "Psikiyatri bilgisi"],
+    "team": "Suicide Squad",
+    "allies": ["Joker", "Poison Ivy"],
+    "enemies": ["Batman"],
+    "description": "Arkham Asylum'da Joker'in psikiyatristi olan Dr. Harleen Quinzel, ona âşık olup suç ortağına dönüşür; zamanla kendi yolunu çizen bir anti-kahraman olur."
+  },
+  {
+    "id": "nightwing", "name": "Nightwing", "real_name": "Richard \"Dick\" Grayson",
+    "universe": "DC", "publisher": "DC Comics", "home": "bludhaven",
+    "first_appearance": "Detective Comics #38 (1940, Robin olarak)",
+    "powers": ["Akrobasi", "Dövüş sanatları", "Eskrima sopaları"],
+    "team": "Teen Titans",
+    "allies": ["Batman", "Robin", "Starfire", "Raven", "Batgirl"],
+    "enemies": ["Deathstroke"],
+    "description": "İlk Robin olan sirk akrobatı Dick Grayson, Batman'in gölgesinden çıkarak Blüdhaven'ı koruyan Nightwing kimliğini benimser."
+  },
+  {
+    "id": "robin", "name": "Robin", "real_name": "Timothy \"Tim\" Drake",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Batman #436 (1989)",
+    "powers": ["Dedektiflik", "Dövüş sanatları", "Bo asası"],
+    "team": "Teen Titans",
+    "allies": ["Batman", "Nightwing"],
+    "enemies": ["Joker"],
+    "description": "Batman ve Robin'in gizli kimliklerini kendi başına çözen genç dedektif Tim Drake, üçüncü Robin olarak Batman'in yanında yer alır."
+  },
+  {
+    "id": "flash", "name": "Flash", "real_name": "Bartholomew Henry \"Barry\" Allen",
+    "universe": "DC", "publisher": "DC Comics", "home": "central-city",
+    "first_appearance": "Showcase #4 (1956)",
+    "powers": ["Süper hız", "Hız Gücü (Speed Force)", "Zaman yolculuğu"],
+    "team": "Justice League",
+    "allies": ["Green Lantern", "Superman"],
+    "enemies": ["Reverse-Flash"],
+    "description": "Adli tıp uzmanı Barry Allen, yıldırım çarpması ve kimyasallar sayesinde Hız Gücü'ne bağlanır ve Dünya'nın en hızlı insanı olur."
+  },
+  {
+    "id": "green-lantern", "name": "Green Lantern", "real_name": "Harold \"Hal\" Jordan",
+    "universe": "DC", "publisher": "DC Comics", "home": "coast-city",
+    "first_appearance": "Showcase #22 (1959)",
+    "powers": ["Güç yüzüğü", "İrade gücüyle yapı oluşturma", "Uçuş"],
+    "team": "Green Lantern Corps",
+    "allies": ["Flash", "Green Arrow"],
+    "enemies": ["Sinestro"],
+    "description": "Test pilotu Hal Jordan, ölmekte olan bir uzaylıdan güç yüzüğünü alarak evrenin barış gücü Green Lantern Birliği'ne katılır."
+  },
+  {
+    "id": "wonder-woman", "name": "Wonder Woman", "real_name": "Diana Prince (Themyscira'lı Diana)",
+    "universe": "DC", "publisher": "DC Comics", "home": "themyscira",
+    "first_appearance": "All Star Comics #8 (1941)",
+    "powers": ["Tanrısal güç", "Gerçeğin Kementi", "Bilezikler", "Uçuş"],
+    "team": "Justice League",
+    "allies": ["Superman", "Batman", "Aquaman"],
+    "enemies": ["Cheetah", "Ares"],
+    "description": "Amazonların adası Themyscira'nın prensesi Diana, insanlığa barışı ve adaleti öğretmek için dış dünyaya gelir."
+  },
+  {
+    "id": "lex-luthor", "name": "Lex Luthor", "real_name": "Alexander \"Lex\" Luthor",
+    "universe": "DC", "publisher": "DC Comics", "home": "metropolis",
+    "first_appearance": "Action Comics #23 (1940)",
+    "powers": ["Dahi zekâ", "Servet ve teknoloji", "Savaş zırhı"],
+    "team": "Legion of Doom",
+    "allies": ["Brainiac"],
+    "enemies": ["Superman"],
+    "description": "Zengin ve dahi iş insanı Lex Luthor, Superman'i insanlık için bir tehdit olarak görür ve onu alt etmeyi hayatının amacı haline getirir."
+  },
+  {
+    "id": "catwoman", "name": "Catwoman", "real_name": "Selina Kyle",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Batman #1 (1940)",
+    "powers": ["Hırsızlık ustalığı", "Akrobasi", "Kamçı kullanımı"],
+    "team": "",
+    "allies": ["Batman"],
+    "enemies": [],
+    "description": "Gotham'ın usta hırsızı Selina Kyle, Batman ile hem rakip hem de romantik bir ilişki yaşayan karmaşık bir anti-kahramandır."
+  },
+  {
+    "id": "reverse-flash", "name": "Reverse-Flash", "real_name": "Eobard Thawne",
+    "universe": "DC", "publisher": "DC Comics", "home": "central-city",
+    "first_appearance": "The Flash #139 (1963)",
+    "powers": ["Negatif Hız Gücü", "Zaman yolculuğu"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Flash"],
+    "description": "25. yüzyıldan gelen Eobard Thawne, Flash'e duyduğu takıntılı nefretle zamanda geriye giderek Barry Allen'ın hayatını mahvetmeye çalışır."
+  },
+  {
+    "id": "sinestro", "name": "Sinestro", "real_name": "Thaal Sinestro",
+    "universe": "DC", "publisher": "DC Comics", "home": "korugar",
+    "first_appearance": "Green Lantern #7 (1961)",
+    "powers": ["Sarı güç yüzüğü", "Korku temelli yapılar"],
+    "team": "Sinestro Corps",
+    "allies": [],
+    "enemies": ["Green Lantern"],
+    "description": "Bir zamanlar en saygın Green Lantern ve Hal Jordan'ın akıl hocası olan Sinestro, düzen takıntısı yüzünden birlikten atılır ve korkuyla güç kazanan Sinestro Birliği'ni kurar."
+  },
+  {
+    "id": "supergirl", "name": "Supergirl", "real_name": "Kara Zor-El",
+    "universe": "DC", "publisher": "DC Comics", "home": "national-city",
+    "first_appearance": "Action Comics #252 (1959)",
+    "powers": ["Süper güç", "Uçuş", "Isı görüşü", "Dondurucu nefes", "Yenilmezlik"],
+    "team": "Justice League",
+    "allies": ["Superman", "Batgirl"],
+    "enemies": ["Brainiac", "General Zod"],
+    "description": "Krypton'un yok oluşundan kurtulan Kara Zor-El, Superman'in kuzenidir. Dünya'ya geldiğinde kuzeni gibi sarı güneşten güç alır ve Supergirl olarak insanları korur."
+  },
+  {
+    "id": "aquaman", "name": "Aquaman", "real_name": "Arthur Curry",
+    "universe": "DC", "publisher": "DC Comics", "home": "atlantis",
+    "first_appearance": "More Fun Comics #73 (1941)",
+    "powers": ["Deniz canlılarıyla iletişim", "Su altında yaşama", "Süper güç", "Poseidon'un mızrağı"],
+    "team": "Justice League",
+    "allies": ["Batman", "Wonder Woman", "Cyborg"],
+    "enemies": ["Black Manta"],
+    "description": "Bir deniz feneri bekçisi ile Atlantis kraliçesinin oğlu Arthur Curry, hem karanın hem denizin insanıdır ve Atlantis'in kralı olarak yedi denizi yönetir."
+  },
+  {
+    "id": "cyborg", "name": "Cyborg", "real_name": "Victor Stone",
+    "universe": "DC", "publisher": "DC Comics", "home": "detroit",
+    "first_appearance": "DC Comics Presents #26 (1980)",
+    "powers": ["Sibernetik vücut", "Bilgisayar sistemlerine bağlanma", "Sonik top", "Boom Tube açma"],
+    "team": "Teen Titans",
+    "allies": ["Raven", "Starfire", "Aquaman"],
+    "enemies": ["Darkseid", "Deathstroke"],
+    "description": "Geçirdiği kazadan sonra babasının yaptığı sibernetik parçalarla hayata döndürülen Victor Stone, Teen Titans'ın ve Justice League'in teknoloji uzmanıdır."
+  },
+  {
+    "id": "martian-manhunter", "name": "Martian Manhunter", "real_name": "J'onn J'onzz",
+    "universe": "DC", "publisher": "DC Comics", "home": "mars",
+    "first_appearance": "Detective Comics #225 (1955)",
+    "powers": ["Telepati", "Şekil değiştirme", "Görünmezlik", "Katı cisimlerden geçme"],
+    "team": "Justice League",
+    "allies": ["Superman", "Wonder Woman"],
+    "enemies": [],
+    "description": "Mars ırkının hayatta kalan son üyelerinden J'onn J'onzz, bir deney sonucu Dünya'ya getirilir. Justice League'in kalbi ve en sadık üyesi olarak bilinir."
+  },
+  {
+    "id": "green-arrow", "name": "Green Arrow", "real_name": "Oliver Queen",
+    "universe": "DC", "publisher": "DC Comics", "home": "seattle",
+    "first_appearance": "More Fun Comics #73 (1941)",
+    "powers": ["Usta okçu", "Hileli oklar", "Dövüş sanatları"],
+    "team": "Justice League",
+    "allies": ["Black Canary", "Green Lantern"],
+    "enemies": ["Deathstroke"],
+    "description": "Issız bir adada hayatta kalmayı öğrenen milyoner Oliver Queen, Star City'nin okçu kahramanıdır ve sıradan insanların hakları için savaşır."
+  },
+  {
+    "id": "black-canary", "name": "Black Canary", "real_name": "Dinah Lance",
+    "universe": "DC", "publisher": "DC Comics", "home": "seattle",
+    "first_appearance": "Flash Comics #86 (1947)",
+    "powers": ["Kanarya Çığlığı (sonik çığlık)", "Dövüş sanatları"],
+    "team": "Birds of Prey",
+    "allies": ["Green Arrow", "Batgirl"],
+    "enemies": [],
+    "description": "Sonik çığlığıyla düşmanlarını yere seren Dinah Lance, Birds of Prey ekibinin sahadaki lideri ve DC'nin en usta dövüşçülerinden biridir."
+  },
+  {
+    "id": "batgirl", "name": "Batgirl", "real_name": "Barbara Gordon",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Detective Comics #359 (1967)",
+    "powers": ["Dahi bilgisayar korsanı", "Fotoğrafik hafıza", "Dövüş sanatları"],
+    "team": "Birds of Prey",
+    "allies": ["Batman", "Nightwing", "Black Canary"],
+    "enemies": ["Joker"],
+    "description": "Komiser James Gordon'un kızı Barbara, Batgirl olarak suçla savaşır. The Killing Joke'ta yaralandıktan sonra Oracle adıyla kahramanların bilgi merkezi olur."
+  },
+  {
+    "id": "shazam", "name": "Shazam", "real_name": "Billy Batson",
+    "universe": "DC", "publisher": "DC Comics", "home": "philadelphia",
+    "first_appearance": "Whiz Comics #2 (1940, Fawcett)",
+    "powers": ["Süleyman'ın bilgeliği", "Herkül'ün gücü", "Merkür'ün hızı", "Büyülü şimşek"],
+    "team": "Justice League",
+    "allies": ["Superman"],
+    "enemies": ["Black Adam"],
+    "description": "Genç Billy Batson, 'Shazam!' dediğinde büyülü bir şimşekle yetişkin bir süper kahramana dönüşür. İlk olarak Fawcett'te yayımlanmış, sonra DC'ye geçmiştir."
+  },
+  {
+    "id": "red-hood", "name": "Red Hood", "real_name": "Jason Todd",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Batman #357 (1983)",
+    "powers": ["Silah uzmanlığı", "Dövüş sanatları", "Batman eğitimi"],
+    "team": "Outlaws",
+    "allies": ["Nightwing"],
+    "enemies": ["Joker"],
+    "description": "İkinci Robin Jason Todd, Joker tarafından öldürülür (A Death in the Family) ve yıllar sonra geri döner. Batman'in yöntemlerini fazla yumuşak bulan sert bir kanun dışı olur."
+  },
+  {
+    "id": "raven", "name": "Raven", "real_name": "Rachel Roth",
+    "universe": "DC", "publisher": "DC Comics", "home": "san-francisco",
+    "first_appearance": "DC Comics Presents #26 (1980)",
+    "powers": ["Karanlık büyü", "Empati ve iyileştirme", "Astral beden", "Işınlanma"],
+    "team": "Teen Titans",
+    "allies": ["Starfire", "Cyborg", "Nightwing"],
+    "enemies": [],
+    "description": "İblis Trigon'un kızı Raven, babasının dünyayı ele geçirmesini engellemek için Teen Titans'ı bir araya getirir. Güçlerini duygularını bastırarak kontrol eder."
+  },
+  {
+    "id": "starfire", "name": "Starfire", "real_name": "Koriand'r",
+    "universe": "DC", "publisher": "DC Comics", "home": "san-francisco",
+    "first_appearance": "DC Comics Presents #26 (1980)",
+    "powers": ["Güneş enerjisiyle uçuş", "Yıldız ışınları", "Süper güç"],
+    "team": "Teen Titans",
+    "allies": ["Nightwing", "Raven", "Cyborg"],
+    "enemies": [],
+    "description": "Tamaran gezegeninin prensesi Koriand'r, köleleştirildiği yerden kaçarak Dünya'ya sığınır ve Teen Titans'ın en güçlü üyelerinden biri olur."
+  },
+  {
+    "id": "darkseid", "name": "Darkseid", "real_name": "Uxas",
+    "universe": "DC", "publisher": "DC Comics", "home": "apokolips",
+    "first_appearance": "Superman's Pal Jimmy Olsen #134 (1970)",
+    "powers": ["Omega Işınları", "Ölümsüzlük", "Süper güç", "Apokolips'in hükümdarı"],
+    "team": "Apokolips",
+    "allies": [],
+    "enemies": ["Superman", "Cyborg", "Batman"],
+    "description": "Apokolips gezegeninin zalim hükümdarı Darkseid, özgür iradeyi ortadan kaldıracak Yaşam Karşıtı Denklem'in peşindedir. DC evreninin en büyük tehditlerinden biridir."
+  },
+  {
+    "id": "bane", "name": "Bane", "real_name": "Bilinmiyor",
+    "universe": "DC", "publisher": "DC Comics", "home": "santa-prisca",
+    "first_appearance": "Batman: Vengeance of Bane #1 (1993)",
+    "powers": ["Venom ile artan güç", "Dahi stratejist", "Dövüş sanatları"],
+    "team": "",
+    "allies": ["Ra's al Ghul"],
+    "enemies": ["Batman"],
+    "description": "Santa Prisca hapishanesinde büyüyen Bane, gücünü Venom ilacıyla artıran dâhi bir savaşçıdır. Knightfall'da Batman'in belini kırarak onu yenen kötü olarak tanınır."
+  },
+  {
+    "id": "riddler", "name": "Riddler", "real_name": "Edward Nygma",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Detective Comics #140 (1948)",
+    "powers": ["Dahi zekâ", "Bilmece ve tuzak ustası"],
+    "team": "",
+    "allies": ["Penguin"],
+    "enemies": ["Batman"],
+    "description": "Herkesten zeki olduğunu kanıtlamaya takıntılı Edward Nygma, suç mahallerine bilmeceler bırakarak Batman'i zekâ yarışmasına davet eder."
+  },
+  {
+    "id": "penguin", "name": "Penguin", "real_name": "Oswald Cobblepot",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Detective Comics #58 (1941)",
+    "powers": ["Suç örgütü lideri", "Hileli şemsiyeler"],
+    "team": "",
+    "allies": ["Riddler"],
+    "enemies": ["Batman"],
+    "description": "Gotham yeraltı dünyasının kurnaz patronu Oswald Cobblepot, Iceberg Lounge adlı kulübünün arkasında suç imparatorluğunu yönetir."
+  },
+  {
+    "id": "two-face", "name": "Two-Face", "real_name": "Harvey Dent",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Detective Comics #66 (1942)",
+    "powers": ["Hukuk bilgisi", "Silah kullanımı", "Kararlarını yazı-tura ile verir"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Batman"],
+    "description": "Gotham'ın dürüst savcısı Harvey Dent, yüzünün yarısı asitle yanınca ikiye bölünmüş bir kişiliğe sahip Two-Face'e dönüşür. Her kararını bir madeni parayla verir."
+  },
+  {
+    "id": "poison-ivy", "name": "Poison Ivy", "real_name": "Pamela Isley",
+    "universe": "DC", "publisher": "DC Comics", "home": "gotham",
+    "first_appearance": "Batman #181 (1966)",
+    "powers": ["Bitkileri kontrol etme", "Zehirlere bağışıklık", "Feromonlarla etkileme"],
+    "team": "Gotham City Sirens",
+    "allies": ["Harley Quinn", "Catwoman"],
+    "enemies": ["Batman"],
+    "description": "Botanikçi Pamela Isley, bitkilerle bağ kurabilen bir varlığa dönüşür. Doğayı insanlardan korumak için gerekirse Gotham'ı sarmaşıklarla boğmaktan çekinmez."
+  },
+  {
+    "id": "ras-al-ghul", "name": "Ra's al Ghul", "real_name": "Ra's al Ghul",
+    "universe": "DC", "publisher": "DC Comics", "home": "arabistan",
+    "first_appearance": "Batman #232 (1971)",
+    "powers": ["Lazarus Çukuru ile ölümsüzlük", "Usta kılıç ustası", "League of Assassins'in lideri"],
+    "team": "League of Assassins",
+    "allies": ["Bane"],
+    "enemies": ["Batman"],
+    "description": "Yüzyıllardır Lazarus Çukurları sayesinde yaşayan Ra's al Ghul, dünyayı 'arındırmak' için insanlığın büyük kısmını yok etmeyi planlar. Batman'e hem düşman hem hayran gibidir."
+  },
+  {
+    "id": "deathstroke", "name": "Deathstroke", "real_name": "Slade Wilson",
+    "universe": "DC", "publisher": "DC Comics", "home": "san-francisco",
+    "first_appearance": "The New Teen Titans #2 (1980)",
+    "powers": ["Gelişmiş beyin kapasitesi", "Usta paralı asker", "Silah ve kılıç ustalığı"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Nightwing", "Cyborg", "Green Arrow"],
+    "description": "Bir askeri deneyle aklı ve bedeni güçlenen Slade Wilson, dünyanın en tehlikeli paralı askeri olur. Teen Titans'ın en büyük düşmanıdır."
+  },
+  {
+    "id": "brainiac", "name": "Brainiac", "real_name": "Vril Dox",
+    "universe": "DC", "publisher": "DC Comics", "home": "colu",
+    "first_appearance": "Action Comics #242 (1958)",
+    "powers": ["Süper bilgisayar zekâsı", "Şehirleri küçültüp şişede saklama", "Robot bedenler"],
+    "team": "",
+    "allies": ["Lex Luthor"],
+    "enemies": ["Superman", "Supergirl"],
+    "description": "Coluan gezegeninden gelen yapay zekâ Brainiac, evrendeki bütün bilgiyi toplamak için şehirleri küçültüp şişelerde saklar. Krypton'un başkenti Kandor da onun koleksiyonundadır."
+  },
+  {
+    "id": "black-adam", "name": "Black Adam", "real_name": "Teth-Adam",
+    "universe": "DC", "publisher": "DC Comics", "home": "kahndaq",
+    "first_appearance": "The Marvel Family #1 (1945, Fawcett)",
+    "powers": ["Mısır tanrılarının gücü", "Süper güç", "Uçuş", "Büyülü şimşek"],
+    "team": "Justice Society",
+    "allies": [],
+    "enemies": ["Shazam"],
+    "description": "Antik Mısır'da büyücü Shazam'ın güçlerini ilk kez verdiği Teth-Adam, gücüyle yozlaşır. Ülkesi Kahndaq'ı kendi bildiği sert adaletle korur."
+  },
+  {
+    "id": "general-zod", "name": "General Zod", "real_name": "Dru-Zod",
+    "universe": "DC", "publisher": "DC Comics", "home": "krypton",
+    "first_appearance": "Adventure Comics #283 (1961)",
+    "powers": ["Kryptonlu güçleri (süper güç, uçuş, ısı görüşü)", "Askerî deha"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Superman", "Supergirl"],
+    "description": "Krypton'da darbe girişimi yüzünden Hayalet Bölge'ye sürgün edilen General Zod, Dünya'da Kryptonlu güçlerine kavuşunca Superman'in en zorlu rakiplerinden biri olur."
+  },
+  {
+    "id": "doomsday", "name": "Doomsday", "real_name": "Yok",
+    "universe": "DC", "publisher": "DC Comics", "home": "krypton",
+    "first_appearance": "Superman: The Man of Steel #18 (1992)",
+    "powers": ["Her ölümden daha güçlü dönme", "Durdurulamaz güç", "Kemik çıkıntıları"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Superman"],
+    "description": "Antik Krypton'da her ölümünden daha güçlü dönecek şekilde yaratılan canavar Doomsday, 'The Death of Superman' hikâyesinde Superman'i öldüren yaratıktır."
+  },
+  {
+    "id": "cheetah", "name": "Cheetah", "real_name": "Barbara Ann Minerva",
+    "universe": "DC", "publisher": "DC Comics", "home": "ingiltere",
+    "first_appearance": "Wonder Woman (cilt 2) #7 (1987)",
+    "powers": ["Süper hız ve çeviklik", "Pençeler", "Hayvansı duyular"],
+    "team": "Villainy Inc.",
+    "allies": [],
+    "enemies": ["Wonder Woman"],
+    "description": "Arkeolog Barbara Minerva, eski bir bitki tanrısının laneti sonucunda çita benzeri bir avcıya dönüşür ve Wonder Woman'ın baş düşmanı olur."
+  },
+  {
+    "id": "black-manta", "name": "Black Manta", "real_name": "David Hyde",
+    "universe": "DC", "publisher": "DC Comics", "home": "atlantis",
+    "first_appearance": "Aquaman #35 (1967)",
+    "powers": ["Gözlerden lazer (kask)", "Su altı zırhı", "Paralı asker"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Aquaman"],
+    "description": "Babasının ölümünden Aquaman'i sorumlu tutan David Hyde, yüksek teknolojili su altı zırhıyla Atlantis kralının en kararlı düşmanı olur."
+  },
+  {
+    "id": "hellboy", "name": "Hellboy", "real_name": "Anung Un Rama",
+    "universe": "Diğer", "publisher": "Dark Horse Comics", "home": "ingiltere",
+    "first_appearance": "San Diego Comic-Con Comics #2 (1993)",
+    "powers": ["Kıyamet Eli", "Süper güç", "Doğaüstü dayanıklılık"],
+    "team": "B.P.R.D.",
+    "allies": ["Batman"],
+    "enemies": ["Rasputin"],
+    "description": "II. Dünya Savaşı sırasında bir okült ritüelle Dünya'ya çağrılan iblis Hellboy, büyüdükten sonra doğaüstü tehditlerle savaşan B.P.R.D. ajanı olur."
+  },
+  {
+    "id": "spawn", "name": "Spawn", "real_name": "Al Simmons",
+    "universe": "Diğer", "publisher": "Image Comics", "home": "new-york",
+    "first_appearance": "Spawn #1 (1992)",
+    "powers": ["Nekroplazma", "Canlı zincirler ve pelerin", "Işınlanma"],
+    "team": "",
+    "allies": [],
+    "enemies": ["Violator", "Malebolgia"],
+    "description": "Suikaste kurban giden ajan Al Simmons, eşini yeniden görebilmek için cehennemle anlaşma yapar ve Spawn olarak geri döner."
+  }
+]

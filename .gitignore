@@ -1,0 +1,17 @@
+# Hazır program: Releases bölümünde zip olarak durur
+/ComicDetective.exe
+/_internal/
+
+# Python
+.venv/
+__pycache__/
+
+# Kullanıcının kayıtları ve programın kendi ürettikleri
+/data/db/
+/data/cache/
+/data/logs/
+/data/backups/
+/data/library/
+
+# Büyük ve kişisel dosyalar
+/data/doom_intro/

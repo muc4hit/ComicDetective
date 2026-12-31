@@ -58,7 +58,8 @@ KLASÖRDE NE VAR?
 Favorileriniz, notlarınız ve okuma geçmişiniz data\db klasöründe tutulur; internete
 hiçbir şey gönderilmez. İki yol da aynı data klasörünü kullanır.
 
-GitHub sürümünde çizgi roman dosyası bulunmaz. Kendi PDF ya da görsellerinizi programdaki
-Kütüphane bölümünden yükleyebilirsiniz.
+Çizgi roman dosyaları ve Doom videosu yalnızca ComicDetective-Windows.zip içindedir; GitHub'ın kod
+sayfasında yoktur (dosyalar çok büyük). Kendi PDF ya da görsellerinizi de programdaki Kütüphane
+bölümünden yükleyebilirsiniz.
 
 Sorun olursa ayrıntılar data\logs\app.log dosyasına yazılır.
